@@ -1,0 +1,5 @@
+secrets.h
+*.pem
+*.key
+.DS_Store
+build/
